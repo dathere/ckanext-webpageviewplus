@@ -9,3 +9,8 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      # 0.1.10 needs Python 3.11, and the browser tests run in CKAN 2.11's
+      # image (Python 3.10). Drop this with CKAN 2.11 support.
+      - dependency-name: "axe-playwright-python"
+        versions: [">=0.1.10"]
