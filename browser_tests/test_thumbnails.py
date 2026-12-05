@@ -92,7 +92,13 @@ def test_axe(listing):
     for img in listing.locator(THUMB).all():
         _decoded_size(img)
     # The titles only: CKAN's Explore menus aren't the extension's.
-    results = AXE.run(listing, context={"include": [[".resource-item .heading"]]}, options={
-        "resultTypes": ["violations"],
-    })
+    options = {"resultTypes": ["violations"]}
+    # CKAN 2.12's own aria-label ("Navigate to resource: <name>", ckan#8294)
+    # leaves the format badge out of the link's name, failing label in name
+    # on every row with or without this extension. Checked where CKAN adds
+    # no label (2.11), so the badge we swap in is still covered.
+    if listing.locator(".resource-item .heading[aria-label]").count():
+        options["rules"] = {"label-content-name-mismatch": {"enabled": False}}
+    results = AXE.run(listing, context={"include": [[".resource-item .heading"]]},
+                      options=options)
     assert results.violations_count == 0, results.generate_report()
