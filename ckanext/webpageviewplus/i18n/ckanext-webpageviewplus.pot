@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ckanext-webpageviewplus 0.14.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-18 18:15+0000\n"
+"POT-Creation-Date: 2026-12-05 16:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -847,7 +847,7 @@ msgid "Site default"
 msgstr ""
 
 #: ckanext/webpageviewplus/templates/webpageviewplus/pdf_form.html:12
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:155
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:158
 msgid ""
 "This PDF can't be shown: the site needs a separate domain for uploaded "
 "content."
@@ -1004,8 +1004,8 @@ msgstr ""
 
 #: ckanext/webpageviewplus/templates/webpageviewplus/repo_page.html:49
 #: ckanext/webpageviewplus/templates/webpageviewplus/view.html:28
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:125
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:151
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:128
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:154
 msgid "Open in new tab"
 msgstr ""
 
@@ -1039,145 +1039,147 @@ msgstr ""
 msgid "Skip embedded content"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:44
-msgid "Interact with {title}"
+#. the button's spoken name. Start it with your translation of "Tap to interact",
+#. word for word; {title} is the embedded page's title.
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:45
+msgid "Tap to interact: {title}"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:44
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:47
 msgid "Tap to interact"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:70
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:73
 msgid "This view loads content from {host}."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:72
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:75
 msgid ""
 "Loading it lets {host} know you are visiting this site, and it may recognise "
 "you if you are signed in there."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:73
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:118
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:76
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:121
 msgid "Privacy policy"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:76
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:79
 msgid "Not loaded, to save data."
 msgstr ""
 
 #. a button loading the embedded page; {size} is its file size, e.g. "1.2 MB".
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:80
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:83
 msgid "Load ({size})"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:80
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:83
 msgid "Load"
 msgstr ""
 
 #. a button that loads the page and remembers, in this browser, to load pages from
 #. {host} without asking.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:85
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:88
 msgid "Always load from {host}"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:92
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:95
 msgid "Content from {host} loads without asking in this browser."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:94
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:97
 msgid "You will be asked again next time."
 msgstr ""
 
 #. a button that forgets the choice to always load pages from a site.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:96
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:99
 msgid "Ask me again"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:108
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:111
 msgid "{title} loaded"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:111
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:114
 msgid "This page connects to"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:117
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:120
 msgid "This view counts visits."
 msgstr ""
 
 #. accessible name of the toolbar under an embedded web page.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:123
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:126
 msgid "Embedded page"
 msgstr ""
 
 #. "Expand" makes the embedded page fill the window; "Fullscreen" fills the screen.
 #. Buttons.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:132
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:135
 msgid "Expand"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:132
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:135
 msgid "Fullscreen"
 msgstr ""
 
 #. a button leaving the expanded (full-window) view.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:134
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:137
 msgid "Close"
 msgstr ""
 
 #. a button reloading the embedded page.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:138
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:141
 msgid "Reload"
 msgstr ""
 
 #. a button opening the device's share sheet for this page.
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:144
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:147
 msgid "Share"
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:157
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:160
 msgid ""
 "This PDF can't be shown: the dataset is private, and this site shows PDFs "
 "only for public datasets."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:159
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:162
 msgid ""
 "There is no PDF to show: only uploaded files and http:// or https:// links "
 "are supported."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:161
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:164
 msgid "Save the view to see the PDF."
 msgstr ""
 
 #. {hosts} is a list of this site's own Git servers, such as "git.example.org,
 #. gitlab.example.org".
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:165
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:168
 msgid ""
 "There is no repository to show: only public repositories on GitHub, GitLab, "
 "Codeberg, Bitbucket and {hosts}, such as https://github.com/ckan/ckan, are "
 "supported."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:167
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:170
 msgid ""
 "There is no repository to show: only public repositories on GitHub, GitLab, "
 "Codeberg and Bitbucket, such as https://github.com/ckan/ckan, are supported."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:170
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:173
 msgid "Save the view to see the repository."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:172
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:175
 msgid ""
 "This page can't be embedded: its host isn't on this site's list of allowed "
 "hosts."
 msgstr ""
 
-#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:174
+#: ckanext/webpageviewplus/templates/webpageviewplus/view.html:177
 msgid "This page cannot be embedded: only http:// and https:// URLs are supported."
 msgstr ""
 

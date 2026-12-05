@@ -902,7 +902,7 @@ class TestAccessibilityMarkup:
 
     def test_tap_to_interact_shield(self, app):
         body = _render(app, {})
-        assert ('aria-label="Interact with Report" hidden><span>Tap to interact</span>'
+        assert ('aria-label="Tap to interact: Report" hidden><span>Tap to interact</span>'
                 '</button>') in body
         # Over the frame, so before it in the markup; shown by the script.
         assert body.index("data-webpageviewplus-shield") < body.index("<iframe")

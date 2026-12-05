@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- The tap-to-interact button's spoken name now starts with its visible text ("Tap to
+  interact: <title>", was "Interact with <title>"), so voice control users can say what they
+  see (WCAG 2.5.3, Label in Name). axe-core 4.14 reports the old name.
+
 ## 0.14.0 (2026-11-18)
 
 ### Added
