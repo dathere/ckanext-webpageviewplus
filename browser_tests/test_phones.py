@@ -160,7 +160,7 @@ def test_tap_to_interact(touch_page, view_urls):
     _coarse(page)
     shield = page.locator(SHIELD)
     expect(shield).to_be_visible()
-    assert shield.get_attribute("aria-label") == "Interact with Interactive fixed 700"
+    assert shield.get_attribute("aria-label") == "Tap to interact: Interactive fixed 700"
     frame, box = page.locator(FRAME).bounding_box(), shield.bounding_box()
     assert abs(box["y"] - frame["y"]) <= 1 and abs(box["height"] - frame["height"]) <= 1
     results = Axe().run(page, context=".webpageviewplus",

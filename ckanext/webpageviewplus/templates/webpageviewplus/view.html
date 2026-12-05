@@ -39,9 +39,12 @@
     {% if after_id %}<a class="webpageviewplus-skip" href="#{{ after_id }}">{{ _('Skip embedded content') }}</a>{% endif %}
     {% set stage %}
     {# Touch screens, frames taller than half the screen: lets the page scroll
-       past the frame until the reader taps it. Shown by the script. #}
+       past the frame until the reader taps it. Shown by the script.
+       The label starts with the visible text (WCAG 2.5.3, label in name). #}
+    {# TRANSLATORS: the button's spoken name. Start it with your translation of "Tap to interact", word for word; {title} is the embedded page's title. #}
+    {% set shield_label = _('Tap to interact: {title}').format(title=frame.title) %}
     <button type="button" class="webpageviewplus-shield" data-webpageviewplus-shield
-            aria-label="{{ _('Interact with {title}').format(title=frame.title) }}" hidden><span>{{ _('Tap to interact') }}</span></button>
+            aria-label="{{ shield_label }}" hidden><span>{{ _('Tap to interact') }}</span></button>
     <iframe class="webpageviewplus-frame"
             title="{{ frame.title }}"
             src="{{ deferred_src if held_back else frame.src }}"
