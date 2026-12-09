@@ -2,4 +2,4 @@
 # uv run --with-requirements. The browsers come from `playwright install`.
 playwright==1.65.2
 pytest==9.2.0
-axe-playwright-python==0.1.8
+axe-playwright-python==0.1.10
